@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumiro, a launcher for Minecraft: Java Edition</title>
+    <meta
+      name="description"
+      content="Lumiro is an unofficial Windows launcher for Minecraft: Java Edition, currently in development."
+    />
+    <style>
+      @font-face {
+        font-family: Unbounded;
+        src: url(unbounded.woff2) format('woff2');
+        font-weight: 200 900;
+      }
+      @font-face {
+        font-family: Manrope;
+        src: url(manrope.woff2) format('woff2');
+        font-weight: 200 800;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #f4f2fb;
+        font: 500 17px/1.65 Manrope, 'Segoe UI', sans-serif;
+        background:
+          radial-gradient(60rem 40rem at 95% 0, #8b5cf64d, transparent 70%),
+          radial-gradient(45rem 30rem at 0 10%, #2e4bd84d, transparent 70%), #0b0a14;
+      }
+      main,
+      footer {
+        max-width: 62rem;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        padding: 1.75rem 0 3.5rem;
+        font: 600 1.05rem Unbounded, sans-serif;
+      }
+      .brand svg {
+        color: #a07bf8;
+      }
+      h1 {
+        max-width: 18ch;
+        margin: 0 0 1.1rem;
+        font: 600 clamp(2rem, 5.5vw, 3.4rem)/1.15 Unbounded, sans-serif;
+        text-wrap: balance;
+      }
+      .lead {
+        max-width: 38rem;
+        margin: 0;
+        color: #b9b5cb;
+        font-size: 1.15rem;
+      }
+      .status {
+        display: inline-block;
+        margin: 1.5rem 0 2.75rem;
+        padding: 0.35rem 0.85rem;
+        border: 1px solid #8b5cf680;
+        border-radius: 8px;
+        background: #8b5cf626;
+        font-weight: 700;
+        font-size: 0.95rem;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid #ffffff29;
+        border-radius: 14px;
+        box-shadow: 0 30px 80px -20px #000;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 15rem 1fr;
+        gap: 1rem 3rem;
+        margin-top: 4rem;
+        padding-top: 2rem;
+        border-top: 1px solid #ffffff1f;
+      }
+      h2 {
+        margin: 0;
+        font-size: 1.4rem;
+        line-height: 1.3;
+      }
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      li + li {
+        margin-top: 0.8rem;
+      }
+      p {
+        margin: 0;
+      }
+      p + p {
+        margin-top: 0.8rem;
+      }
+      section li,
+      section p {
+        max-width: 38rem;
+        color: #b9b5cb;
+      }
+      strong {
+        color: #f4f2fb;
+      }
+      footer {
+        margin-top: 4.5rem;
+        padding-bottom: 3rem;
+        color: #9590ab;
+        font-size: 0.95rem;
+      }
+      @media (max-width: 44rem) {
+        section {
+          grid-template-columns: 1fr;
+        }
+        .brand {
+          padding-bottom: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <svg aria-hidden="true" viewBox="0 0 32 32" width="28" height="28" fill="currentColor">
+          <path d="M14.8 28V16.2L3 6c0 10.4 3.4 18.4 11.8 22Z" />
+          <path d="M17.2 28V16.2L29 6c0 10.4-3.4 18.4-11.8 22Z" opacity=".62" />
+          <path d="m16 3 3.9 4.7L16 12.4l-3.9-4.7L16 3Z" />
+        </svg>
+        Lumiro
+      </div>
+
+      <h1>A launcher for Minecraft: Java Edition</h1>
+      <p class="lead">
+        Lumiro is a Windows app for signing in, managing your game and starting it. It is made for
+        players who own Minecraft: Java Edition.
+      </p>
+      <p class="status">In development, not available to download yet</p>
+
+      <img
+        src="launcher.png"
+        width="1280"
+        height="800"
+        alt="Lumiro settings screen in Polish, with five colour themes and an accent colour picker"
+      />
+
+      <section>
+        <h2>Built so far</h2>
+        <ul>
+          <li><strong>Microsoft sign-in.</strong> It opens in your own browser and supports several accounts.</li>
+          <li><strong>Ownership check.</strong> Accounts without Minecraft: Java Edition cannot be added.</li>
+          <li><strong>Interface.</strong> Five themes, custom accent colours, English and Polish.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Planned</h2>
+        <ul>
+          <li><strong>Game installs.</strong> Official files downloaded directly from Mojang servers and verified.</li>
+          <li><strong>Profiles and mods.</strong> Separate game folders, with mods from Modrinth.</li>
+          <li><strong>Cosmetics.</strong> Original capes, wings and hats shown by an optional Fabric mod. They are visual only and give no gameplay advantage.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Your account and data</h2>
+        <div>
+          <p>You enter your password only on the Microsoft website. Lumiro never sees it.</p>
+          <p>
+            Sign-in tokens are encrypted and stored on your computer. They are sent only to the
+            Microsoft, Xbox and Minecraft services that need them, never to a Lumiro server.
+          </p>
+          <p>Signing out in the launcher deletes the saved session from your computer.</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Lumiro is an unofficial product. It is not approved by or associated with Mojang or Microsoft.
+    </footer>
+  </body>
+</html>
